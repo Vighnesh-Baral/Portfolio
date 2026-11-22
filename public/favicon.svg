@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect x="1" y="1" width="62" height="62" rx="17" fill="#F5F7FF"/>
+  <rect x="1" y="1" width="62" height="62" rx="17" stroke="#DCE3F8" stroke-width="2"/>
+  <text x="9" y="42" fill="#1B2030" font-family="Inter, Arial, Helvetica, sans-serif" font-size="28" font-weight="800" letter-spacing="-2.1">VB</text>
+  <circle cx="51.5" cy="40.5" r="4.5" fill="#5875F5"/>
+</svg>
