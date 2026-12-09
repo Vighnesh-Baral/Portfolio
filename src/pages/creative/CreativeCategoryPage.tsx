@@ -109,7 +109,12 @@ export default function CreativeCategoryPage() {
                             <DriveVideoEmbed fileId={video.fileId} title={video.title} />
                             <div className="creative-video-caption">
                               <span>{String(videoIndex + 1).padStart(2, '0')}</span>
-                              <div><h3>{video.title}</h3><p>{video.description}</p></div>
+                              <div>
+                                <h3>{video.title}</h3><p>{video.description}</p>
+                                <a className="creative-video-source" href={`https://drive.google.com/file/d/${encodeURIComponent(video.fileId)}/view`} target="_blank" rel="noreferrer">
+                                  Open in Google Drive <ArrowUpRight size={12} />
+                                </a>
+                              </div>
                             </div>
                           </article>
                         ))}

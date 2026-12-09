@@ -34,6 +34,9 @@ export const creativePages: CreativePageData[] = [
         { title: 'Julius Caesar: Betrayal', src: '/creative/photoshop/julius-caesar-betrayal.webp', alt: 'Red and black Julius Caesar poster featuring a dramatic historical scene and bold vertical typography.' },
         { title: 'Napoleon: Through the Alps', src: '/creative/photoshop/napoleon-through-the-alps.webp', alt: 'Red and black Napoleon Crossing the Alps poster with a bold editorial layout.' },
         { title: 'Max Verstappen: Red Bull Racing', src: '/creative/photoshop/max-verstappen-red-bull.webp', alt: 'Max Verstappen Red Bull Racing collage poster with layered portraits and blue typography.' },
+        { title: 'EsDeeKid: Rebel', src: '/creative/photoshop/esdeekid-rebel.jpg', alt: 'Grainy blue and white EsDeeKid poster with an inverted balaclava portrait over large REBEL lettering and a short artist biography.' },
+        { title: 'Jeff Buckley', src: '/creative/photoshop/jeff-buckley.jpg', alt: 'Black and white Jeff Buckley poster with a heavy grain treatment, a lyric set in large lowercase type and a handwritten signature.' },
+        { title: 'Michael Olise', src: '/creative/photoshop/michael-olise.jpg', alt: 'Teal and violet duotone Michael Olise poster showing him in a Bayern Munich shirt holding a Player of the Season award, with a script signature.' },
       ] },
     ],
   },
@@ -64,7 +67,9 @@ export const creativePages: CreativePageData[] = [
     intro: 'Three-dimensional work, scenes and experiments.',
     description: 'A space for rendered studies, 3D modelling, environments and experiments across Blender and Unreal Engine.',
     subcategories: [
-      { id: 'blender', title: 'Blender', description: 'Modelling, materials, lighting, product renders, environments and animation experiments.', tools: ['Blender', 'Modelling', 'Rendering'], visual: 'blender' },
+      { id: 'blender', title: 'Blender', description: 'Modelling, materials, lighting, product renders, environments and animation experiments.', tools: ['Blender', 'Modelling', 'Rendering'], visual: 'blender', videos: [
+        { title: 'Car Animation', fileId: '1w5DYmhD2F0sS2Lw4timgJenwW1PRe78p', description: 'Car animation made in Blender.' },
+      ] },
       { id: 'unreal-engine', title: 'Unreal Engine', description: 'Interactive scenes, environment design, lighting studies and interactive 3D experiments.', tools: ['Unreal Engine', 'Interactive 3D', 'Environment Design'], visual: 'unreal' },
     ],
   },

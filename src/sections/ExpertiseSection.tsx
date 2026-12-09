@@ -22,7 +22,7 @@ export default function ExpertiseSection() {
           {skillGroups.map((group, index) => {
             const Icon = icons[index];
             return (
-              <ScrollReveal key={group.title} delay={index * 0.08} distance={30}>
+              <ScrollReveal key={group.title} className="expertise-card-reveal" delay={index * 0.08} distance={30}>
               <article className="expertise-card">
                 <div className="expertise-card-head">
                   <span className="expertise-icon"><Icon size={19} strokeWidth={1.7} /></span>

@@ -39,11 +39,14 @@
   justify-content: center;
   gap: .005em;
   color: #171b26;
-  font-family: var(--font-display);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   font-size: clamp(60px, 12vw, 154px);
   font-weight: 700;
   line-height: .98;
-  letter-spacing: -.075em;
+  letter-spacing: -.045em;
+  font-kerning: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   white-space: nowrap;
 }
 .portfolio-intro-word span {
@@ -51,12 +54,14 @@
   will-change: opacity, filter, transform;
 }
 .portfolio-intro-name {
-  margin-top: 20px;
-  color: #7c879b;
-  font-family: var(--font-body);
-  font-size: clamp(10px, 1.1vw, 13px);
-  font-weight: 600;
-  letter-spacing: .2em;
+  margin-top: 22px;
+  color: #5f6a7f;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: clamp(13px, 1.35vw, 17px);
+  font-weight: 500;
+  letter-spacing: .12em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   opacity: 0;
   filter: blur(8px);
   transform: translate3d(0,10px,0);
@@ -79,30 +84,6 @@
     filter 300ms ease,
     transform 300ms ease;
 }
-.portfolio-intro-skip {
-  position: absolute;
-  z-index: 2;
-  right: clamp(20px, 4vw, 54px);
-  bottom: clamp(20px, 4vw, 42px);
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 9px 12px;
-  border: 1px solid rgba(126,139,165,.24);
-  border-radius: 999px;
-  color: #7b8598;
-  background: rgba(255,255,255,.55);
-  font: 700 9px var(--font-body);
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  cursor: pointer;
-  transition: color 180ms ease, border-color 180ms ease, background 180ms ease;
-}
-.portfolio-intro-skip:hover {
-  border-color: rgba(82,111,245,.35);
-  color: #526ff5;
-  background: rgba(255,255,255,.9);
-}
 .text-reveal-word {
   display: inline-block;
   will-change: opacity, filter, transform;
@@ -110,19 +91,18 @@
 @media (max-width: 520px) {
   .portfolio-intro-word {
     font-size: clamp(54px, 14vw, 78px);
-    letter-spacing: -.07em;
+    letter-spacing: -.04em;
   }
   .portfolio-intro-name {
     margin-top: 15px;
-    letter-spacing: .14em;
+    letter-spacing: .1em;
   }
 }
 @media (prefers-reduced-motion: reduce) {
   .portfolio-intro { display: none; }
   .portfolio-intro-curtain,
   .portfolio-intro-name,
-  .portfolio-intro-word span,
-  .portfolio-intro-skip {
+  .portfolio-intro-word span {
     transition: none !important;
   }
 }

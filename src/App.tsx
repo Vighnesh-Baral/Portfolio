@@ -4,7 +4,7 @@ import Home from './pages/Home';
 import ProjectDetailPage from './pages/project-details/ProjectDetailPage';
 import CreativeCategoryPage from './pages/creative/CreativeCategoryPage';
 import ScrollProgress from './components/ui/ScrollProgress';
-import IntroAnimation from './components/ui/IntroAnimation';
+import IntroAnimation, { hasIntroPlayed } from './components/ui/IntroAnimation';
 import './styles/intro-animation.css';
 
 function ScrollToTop() {
@@ -18,7 +18,9 @@ function ScrollToTop() {
 }
 
 function AppRoutes() {
-  const [introDone, setIntroDone] = useState(false);
+  const { pathname } = useLocation();
+  // The intro plays only on the first homepage visit of a browser tab session.
+  const [introDone, setIntroDone] = useState(() => pathname !== '/' || hasIntroPlayed());
   const handleIntroDone = useCallback(() => setIntroDone(true), []);
 
   return (

@@ -98,6 +98,9 @@ export default function ProjectDetailPage() {
                 title={`${project.title} project demonstration`}
               />
             </div>
+            <a className="detail-video-source" href={`https://drive.google.com/file/d/${encodeURIComponent(project.demoVideoId)}/view`} target="_blank" rel="noreferrer">
+              Open in Google Drive <ArrowUpRight size={13} />
+            </a>
             <div className="detail-gallery-heading">
               <div><span className="detail-section-index">PRODUCT SCREENSHOTS</span><h3>Inside the application.</h3></div>
               <span>{project.screenshots.length} original screens</span>

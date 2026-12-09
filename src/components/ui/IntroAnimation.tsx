@@ -7,6 +7,25 @@ const LETTER_IN_DURATION = 680;
 const LETTER_OUT_STAGGER = 42;
 const LETTER_OUT_DURATION = 420;
 
+/** sessionStorage key: the intro plays once per browser tab session. */
+export const INTRO_SESSION_KEY = 'vb-portfolio-intro-played';
+
+export function markIntroPlayed() {
+  try {
+    window.sessionStorage.setItem(INTRO_SESSION_KEY, '1');
+  } catch {
+    // Storage can be unavailable (privacy modes); the intro then simply plays.
+  }
+}
+
+export function hasIntroPlayed() {
+  try {
+    return window.sessionStorage.getItem(INTRO_SESSION_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
 type Phase = 'idle' | 'in' | 'out' | 'done';
 
 type IntroAnimationProps = {
@@ -19,6 +38,10 @@ export default function IntroAnimation({ onDone }: IntroAnimationProps) {
   const reduceMotion = useReducedMotion();
 
   useEffect(() => {
+    // Flag the session as soon as the intro starts, so leaving mid-animation
+    // or reloading does not replay it.
+    markIntroPlayed();
+
     if (reduceMotion) {
       onDone();
       return;
@@ -42,11 +65,6 @@ export default function IntroAnimation({ onDone }: IntroAnimationProps) {
       document.body.style.overflow = previousOverflow;
     };
   }, [onDone, reduceMotion]);
-
-  const skipIntro = () => {
-    setPhase('done');
-    onDone();
-  };
 
   if (phase === 'done' || reduceMotion) return null;
 
@@ -96,10 +114,6 @@ export default function IntroAnimation({ onDone }: IntroAnimationProps) {
           Vighnesh Baral
         </div>
       </div>
-
-      <button className="portfolio-intro-skip" type="button" onClick={skipIntro}>
-        Skip intro <span aria-hidden="true">↗</span>
-      </button>
     </div>
   );
 }
