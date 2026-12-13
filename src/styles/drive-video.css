@@ -11,3 +11,25 @@
   height: 100%;
   border: 0;
 }
+
+/*
+ * On phones Google Drive serves its mobile player, which places a control
+ * strip (about 58px) above a full-width 16:9 video. A plain 16:9 frame pushes
+ * the video down and crops its bottom, so phones get a frame that is 16:9
+ * plus room for that strip. Desktops and tablets keep the 16:9 frame.
+ */
+@media (hover: none) and (pointer: coarse) and (max-width: 760px) {
+  .drive-video-embed,
+  .creative-video-card .drive-video-embed,
+  .detail-video-frame .drive-video-embed {
+    --drive-mobile-controls: 58px;
+    height: auto;
+    max-height: none;
+    aspect-ratio: auto;
+    padding-top: calc(56.25% + var(--drive-mobile-controls));
+  }
+  .drive-video-embed iframe {
+    position: absolute;
+    inset: 0;
+  }
+}
