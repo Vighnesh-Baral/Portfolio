@@ -20,7 +20,7 @@ export default function ProjectsSection() {
 
         <div className="projects-grid">
           {projects.map((project, index) => (
-            <ScrollReveal key={project.number} delay={index * 0.12} distance={38}>
+            <ScrollReveal key={project.number} className="project-card-reveal" delay={index * 0.12} distance={38}>
               <ProjectCard project={project} />
             </ScrollReveal>
           ))}

@@ -69,6 +69,7 @@ export const creativePages: CreativePageData[] = [
     subcategories: [
       { id: 'blender', title: 'Blender', description: 'Modelling, materials, lighting, product renders, environments and animation experiments.', tools: ['Blender', 'Modelling', 'Rendering'], visual: 'blender', videos: [
         { title: 'Car Animation', fileId: '1w5DYmhD2F0sS2Lw4timgJenwW1PRe78p', description: 'Car animation made in Blender.' },
+        { title: 'Elden Ring Inspired Theme Animation', fileId: '1IZN2JYbylbSVqb2Cf6GVwOjk8lB9M0LA', description: 'Elden Ring inspired theme animation made in Blender.' },
       ] },
       { id: 'unreal-engine', title: 'Unreal Engine', description: 'Interactive scenes, environment design, lighting studies and interactive 3D experiments.', tools: ['Unreal Engine', 'Interactive 3D', 'Environment Design'], visual: 'unreal' },
     ],
